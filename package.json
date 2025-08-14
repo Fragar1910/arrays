@@ -1,0 +1,16 @@
+{
+  "name": "array-operations",
+  "version": "1.0.0",
+  "description": "Operaciones de conjuntos sobre arrays de números enteros",
+  "main": "src/arrayOperations.js",
+  "scripts": {
+    "test": "jest",
+    "start": "node src/main.js"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "keywords": ["arrays", "sets", "javascript", "union", "intersection", "difference"],
+  "author": "",
+  "license": "MIT"
+}
